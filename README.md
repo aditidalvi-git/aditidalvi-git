@@ -1,62 +1,88 @@
 
+<!-- ======================================================= -->
+<!--              ADITI NITIN DALVI - GITHUB                 -->
+<!-- ======================================================= -->
+
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:075985,100:0891B2&height=220&section=header&text=Aditi%20Nitin%20Dalvi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Electronics%20Engineering%20%7C%20VLSI%20Design%20%26%20Technology&descSize=16&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:075985,100:0891B2&height=230&section=header&text=Aditi%20Nitin%20Dalvi&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=ELECTRONICS%20ENGINEERING%20%7C%20VLSI%20DESIGN%20%26%20TECHNOLOGY&descSize=15&descAlignY=55"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Aspiring+RTL+Design+Engineer;Verilog+HDL+Developer;ASIC+Design+%26+Verification+Enthusiast;Electronics+Engineering+Student;Exploring+the+World+of+Semiconductors" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=55&lines=Aspiring+RTL+Design+Engineer;Verilog+HDL+Developer;ASIC+Design+%26+Verification+Enthusiast;Electronics+Engineering+Student;Exploring+Semiconductor+Technology" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aditi-nitin-dalvi-0146a32a3)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/aditidalvi-git)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aditidalvi07@gmail.com)
+<a href="https://linkedin.com/in/aditi-nitin-dalvi-0146a32a3">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/aditidalvi-git">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:aditidalvi07@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=aditidalvi-git&label=PROFILE%20VIEWS&color=0891B2&style=flat-square" />
 
 </div>
 
 ---
 
+<!-- ABOUT ME -->
+
 ## 👩‍💻 About Me
 
-Hello! I'm **Aditi Nitin Dalvi**, a Third-Year B.Tech Electronics Engineering student specializing in **VLSI Design & Technology** at Dr. V.V.P. College of Engineering, Ahilyanagar, India.
+Hello! I'm **Aditi Nitin Dalvi**, a Third-Year B.Tech Electronics Engineering student specializing in **VLSI Design & Technology** at Dr. V.V.P. College of Engineering, Ahilyanagar, Maharashtra, India.
 
-I'm passionate about semiconductor technology, digital electronics, RTL design and ASIC design.
+I am passionate about semiconductor technology, digital electronics, RTL design and ASIC design. I enjoy building digital systems using Verilog HDL and exploring simulation-based verification methodologies.
 
-- 🎓 B.Tech Electronics Engineering – VLSI Design & Technology.
-- 🔭 Currently exploring RTL Design and Design Verification.
-- 💻 Hands-on experience with Verilog HDL and digital design.
-- 🧪 Interested in simulation, testbench development and waveform analysis.
-- 🚀 Aspiring RTL Design / ASIC Design Engineer.
-- 📍 Ahilyanagar, Maharashtra, India.
-- 🎯 Expected Graduation: 2028.
+- 🎓 **Education:** B.Tech Electronics Engineering – VLSI Design & Technology.
+- 🏫 **College:** Dr. V.V.P. College of Engineering.
+- 💻 **Specialization:** RTL Design and Design Verification.
+- 🔬 **Technical Interest:** ASIC Design, Digital IC Design and Semiconductors.
+- 🧪 **Experience:** Verilog RTL, Testbench Development and Simulation.
+- 🚀 **Career Goal:** Aspiring RTL Design / ASIC Design Engineer.
+- 📍 **Location:** Ahilyanagar, Maharashtra, India.
+- 🎯 **Expected Graduation:** 2028.
 
 ---
 
+<!-- TECHNICAL SKILLS -->
+
 ## ⚡ Technical Skills
 
-### HDL & Programming
+### 🔹 HDL & Programming
 
-<p>
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=c,python&theme=dark" />
-</p>
 
-![Verilog](https://img.shields.io/badge/Verilog%20HDL-RTL%20Design-007ACC?style=for-the-badge)
-![Digital Logic](https://img.shields.io/badge/Digital-Electronics-2563EB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Verilog-HDL-007ACC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RTL-Design-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Digital-Logic-0891B2?style=for-the-badge"/>
 
-### EDA & Simulation Tools
+</div>
 
-![ModelSim](https://img.shields.io/badge/ModelSim-Simulation-0891B2?style=for-the-badge)
-![Vivado](https://img.shields.io/badge/Xilinx-Vivado-EA580C?style=for-the-badge)
-![Icarus](https://img.shields.io/badge/Icarus-Verilog-0F766E?style=for-the-badge)
-![EDA Playground](https://img.shields.io/badge/EDA-Playground-475569?style=for-the-badge)
+### 🔹 EDA & Simulation Tools
 
-### Core Concepts
+<div align="center">
 
-- RTL Design
+<img src="https://img.shields.io/badge/ModelSim-Simulation-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Xilinx-Vivado-EA580C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Icarus-Verilog-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EDA-Playground-475569?style=for-the-badge"/>
+
+</div>
+
+### 🔹 Core Technical Concepts
+
+- Verilog HDL and RTL Design
 - Finite State Machines (FSM)
-- Combinational & Sequential Logic
-- Counters, Adders and ALU
-- FIFO Architecture
+- Combinational and Sequential Logic
+- Counters, Adders and ALU Design
+- FIFO Architecture and Status Flags
 - Functional Verification
 - Self-Checking Testbenches
 - Waveform Analysis
@@ -65,114 +91,147 @@ I'm passionate about semiconductor technology, digital electronics, RTL design a
 
 ---
 
+<!-- PROJECTS -->
+
 ## 🚀 Featured Projects
 
-### 1. 160-bit Synchronous FIFO Buffer
+### 01. 160-bit Synchronous FIFO Buffer
+
+<img align="right" width="120" src="https://img.shields.io/badge/PROJECT-FIFO-0891B2?style=for-the-badge"/>
 
 **Technology:** Verilog HDL | ModelSim
 
 - Designed a 160-bit wide, 4-entry deep synchronous FIFO.
-- Implemented read/write pointers, register array and count register.
-- Designed full, empty and count status flags.
+- Implemented register array, read/write pointers and count register.
+- Developed full, empty and count status flags.
 - Handled simultaneous read and write operations.
-- Developed a self-checking Verilog testbench.
+- Created a self-checking Verilog testbench.
 - Verified reset, overflow, ordered read-out and simultaneous operations.
 
 **Simulation Result:** PASS – 0 Errors, 0 Warnings (581 ns).
 
-### 2. Traffic Light Controller – FSM
+<br clear="right"/>
+
+### 02. Traffic Light Controller – FSM
 
 **Technology:** Verilog HDL | ModelSim
 
 - Designed an FSM-based traffic light controller.
 - Implemented state transitions and output control.
-- Verified functional behaviour through simulation and waveform analysis.
+- Verified state transitions through simulation and waveform analysis.
 
-### 3. 4-bit Ripple Carry Adder
+### 03. 4-bit Ripple Carry Adder
 
 **Technology:** Verilog HDL
 
 - Implemented a structural adder using full-adder blocks.
-- Verified sum and carry outputs using a testbench.
+- Verified sum and carry behaviour using a Verilog testbench.
 
-### 4. Asynchronous Up/Down Counter
+### 04. Asynchronous Up/Down Counter
 
 **Technology:** Verilog HDL | Simulation
 
-- Designed an up/down counter.
+- Designed and simulated an up/down counter.
 - Performed clock-driven functional verification.
 - Analysed waveform behaviour.
 
-### 5. 16-bit ALU
+### 05. 16-bit ALU
 
 **Technology:** Verilog HDL
 
 - Implemented a multi-operation arithmetic logic unit.
-- Verified arithmetic and logical operations using a dedicated testbench.
+- Verified arithmetic and logical outputs using a dedicated testbench.
 
 ---
 
-## 💼 Experience
+<!-- EXPERIENCE -->
 
-**VLSI Intern – UptoSkills**  
-September 2026 – December 2026
+## 💼 Internship & Work Experience
 
-- Developed and verified synchronous FIFO RTL.
+### 🔬 VLSI Intern – UptoSkills
+
+**September 2026 – December 2026**
+
+- Developed and verified synchronous FIFO RTL for the SBSC project.
 - Worked with Verilog testbenches and ModelSim waveform debugging.
 
-**Machine Learning Intern – CodeAlpha**  
-October 2026
+### 🤖 Machine Learning Intern – CodeAlpha
 
-- Completed practical assignments and projects.
+**October 2026**
+
+- Completed a one-month virtual Machine Learning internship.
+- Worked on practical assignments and projects.
 - Received a Letter of Recommendation.
 
-**Junior Technician – Tata Electronics Pvt. Ltd.**  
-December 2021 – September 2024
+### ⚙️ Junior Technician – Tata Electronics Pvt. Ltd.
 
-- 2 years and 9 months of experience in electronics manufacturing.
-- Gained exposure to industrial processes and team-based work.
+**December 2021 – September 2024**
+
+- Gained 2 years and 9 months of experience in an electronics manufacturing environment.
+- Developed understanding of industrial processes, discipline and teamwork.
+
+---
+
+<!-- CERTIFICATIONS -->
+
+## 🏆 Certifications & Achievements
+
+- 🎓 Complete ASIC Design Flow: VLSI From Idea to Silicon – Udemy (45.5 Hours), August 2026.
+- 🏅 Introduction to Semiconductors – Intel & India Semiconductor Mission (MeitY), November 2026.
+- 📊 GenAI Powered Data Analytics – Tata Forage Job Simulation.
+- 🔐 Cybersecurity Analyst – Tata Forage Job Simulation.
+- 💻 Software Engineering – Commonwealth Bank Forage.
+- 🔎 Data Labeling – Forage.
+- 🔐 Cybersecurity – Mastercard Forage.
+- 🤝 Business Etiquette – TCS iON.
+- 🎨 Canva for College Students – Coursera Project Network.
 
 ---
 
-## 🏆 Certifications
-
-- Complete ASIC Design Flow: VLSI From Idea to Silicon – Udemy (45.5 Hours), August 2026.
-- Introduction to Semiconductors – Intel & India Semiconductor Mission, November 2026.
-- Cybersecurity Analyst – Tata Forage Job Simulation.
-- GenAI Powered Data Analytics – Tata Forage.
-- Software Engineering – Commonwealth Bank Forage.
-- Data Labeling – Forage.
-- Cybersecurity – Mastercard Forage.
-- Business Etiquette – TCS iON.
-- Canva for College Students – Coursera Project Network.
-
----
+<!-- GITHUB STATS -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aditidalvi-git&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aditidalvi-git&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditidalvi-git&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditidalvi-git&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=aditidalvi-git&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=aditidalvi-git&theme=tokyonight&hide_border=true&border_radius=10"/>
 
 </div>
 
 ---
+
+<!-- CONTRIBUTION ACTIVITY -->
 
 ## 🐍 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aditidalvi-git/aditidalvi-git/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/aditidalvi-git/aditidalvi-git/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
 ---
 
-## 🌱 Currently Learning
+<!-- CURRENT LEARNING -->
+
+## 🌱 Currently Learning & Exploring
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Advanced-Verilog%20HDL-007ACC?style=flat-square"/>
+<img src="https://img.shields.io/badge/RTL-Design-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/ASIC-Design-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Digital-IC%20Design-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Functional-Verification-475569?style=flat-square"/>
+<img src="https://img.shields.io/badge/Semiconductor-Technology-0369A1?style=flat-square"/>
+
+</div>
 
 - Advanced Verilog HDL.
 - RTL Design Methodology.
@@ -183,22 +242,26 @@ December 2021 – September 2024
 
 ---
 
+<!-- CONNECT -->
+
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with engineers, students, recruiters and professionals working in the semiconductor and VLSI industry.
 
 <div align="center">
 
-**Let's learn, innovate and build the future of semiconductor technology!**
+### Let's learn, innovate and build the future of semiconductor technology!
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aditi-nitin-dalvi-0146a32a3)
+<a href="https://linkedin.com/in/aditi-nitin-dalvi-0146a32a3">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail)](mailto:aditidalvi07@gmail.com)
+<a href="mailto:aditidalvi07@gmail.com">
+<img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:075985,100:0891B2&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:075985,100:0891B2&height=120&section=footer"/>
 
 </div>
