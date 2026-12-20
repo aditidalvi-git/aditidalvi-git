@@ -2,10 +2,9 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="![Uploading semiconductor-banner.png…]()
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,50:075985,100:0891B2&height=220&section=header&text=Aditi%20Nitin%20Dalvi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Electronics%20Engineering%20%7C%20VLSI%20Design%20%26%20Technology&descSize=16&descAlignY=55"/>
 
-
-<img src="![Uploading semiconductor-banner.png…]()
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Aspiring+RTL+Design+Engineer;Verilog+HDL+Developer;ASIC+Design+%26+Verification+Enthusiast;Electronics+Engineering+Student;Exploring+the+World+of+Semiconductors" />
 
 <br/>
 
