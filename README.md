@@ -92,6 +92,21 @@ I am passionate about semiconductor technology, digital electronics, RTL design 
 
 ---
 
+---
+
+## 🎮 Play My Semiconductor Game
+
+<p align="center">
+  <a href="https://aditidalvi-git.github.io/aditidalvi-git/">
+    <img src="https://img.shields.io/badge/PLAY-CHIP%20RUNNER-00CFFF?style=for-the-badge&logo=target&logoColor=white" alt="Play Chip Runner"/>
+  </a>
+</p>
+
+<p align="center">
+  Challenge yourself to power the processor by collecting all five energy nodes!
+</p>
+
+
 <!-- PROJECTS -->
 
 ## 🚀 Featured Projects
