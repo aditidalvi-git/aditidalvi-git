@@ -2,7 +2,8 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="<img width="2309" height="1299" alt="5ir_FLwStiwfric5YnHmZYoeCQFZh6_JWSuHhmTSMWGlzByndqaMrEdwxwYRGAYQyz_qS9rozzfM9PU-VtAqHY0UOetvnCqIxtJ4ashhdo2goU6_hrZx42iyC2eeOxXj8vlOo6gN4Ip-SgQRsEMtKI2Zx13pTjKAjRaR0XTBXiIjVM45tunJJmIM1WrmAuYd" src="https://github.com/user-attachments/assets/f71f0f5d-45e9-4bfb-9a1b-aad32e883aea" />
+<img width="100%" src="![Uploading semiconductor-banner.png…]()
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Aspiring+RTL+Design+Engineer;Verilog+HDL+Developer;ASIC+Design+%26+Verification+Enthusiast;Electronics+Engineering+Student;Exploring+the+World+of+Semiconductors" />
 
