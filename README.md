@@ -6,7 +6,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="<img width="1983" height="793" alt="a3e2b358-6a36-4422-a7cb-44cfc139ea80" src="https://github.com/user-attachments/assets/956ab01a-e0c5-4493-b9c5-2934b304a765" />
+"<img width="1983" height="793" alt="a3e2b358-6a36-4422-a7cb-44cfc139ea80" src="https://github.com/user-attachments/assets/956ab01a-e0c5-4493-b9c5-2934b304a765" />
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=55&lines=Aspiring+RTL+Design+Engineer;Verilog+HDL+Developer;ASIC+Design+%26+Verification+Enthusiast;Electronics+Engineering+Student;Exploring+Semiconductor+Technology" />
