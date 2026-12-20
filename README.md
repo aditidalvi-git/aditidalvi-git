@@ -107,6 +107,17 @@ I am passionate about semiconductor technology, digital electronics, RTL design 
 </p>
 
 
+## 🎮 Semiconductor Gaming Lab
+
+Explore my interactive VLSI and semiconductor mini-games!
+
+<p align="center">
+  <a href="https://aditidalvi-git.github.io/aditidalvi-git/">
+    <img src="https://img.shields.io/badge/PLAY-ADITI'S%20CHIP%20LAB-00BFFF?style=for-the-badge&logo=gamepad&logoColor=white" />
+  </a>
+</p>
+
+
 <!-- PROJECTS -->
 
 ## 🚀 Featured Projects
