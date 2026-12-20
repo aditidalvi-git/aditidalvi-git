@@ -5,7 +5,7 @@
 <img width="100%" src="![Uploading semiconductor-banner.png…]()
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Aspiring+RTL+Design+Engineer;Verilog+HDL+Developer;ASIC+Design+%26+Verification+Enthusiast;Electronics+Engineering+Student;Exploring+the+World+of+Semiconductors" />
+<img src="![Uploading semiconductor-banner.png…]()
 
 <br/>
 
