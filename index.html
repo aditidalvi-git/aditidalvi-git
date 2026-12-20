@@ -1,351 +1,75 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHIP RUNNER | Dalvi Aditi Nitin</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071321">
+<title>Aditi's Chip Lab | Semiconductor Arcade</title>
 <style>
-:root {
-  --cyan: #32e6ff;
-  --blue: #087cff;
-  --bg: #050b18;
-  --panel: #0b1930;
-  --green: #68ffb0;
-  --red: #ff557d;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 24px 14px 40px;
-  color: #eafaff;
-  font-family: Arial, sans-serif;
-  text-align: center;
-  background:
-    radial-gradient(ellipse at 50% 0%, #123c62 0%, transparent 55%),
-    var(--bg);
-}
-header { max-width: 850px; margin: 0 auto 20px; }
-.eyebrow {
-  color: var(--cyan);
-  letter-spacing: 4px;
-  font-size: 11px;
-  font-weight: bold;
-}
-h1 {
-  font-size: clamp(30px, 7vw, 54px);
-  margin: 12px 0 5px;
-  color: white;
-  text-shadow: 0 0 22px #00cfff;
-}
-.subtitle { color: #9bbbd1; font-size: 14px; }
-main { max-width: 760px; margin: auto; }
-.panel {
-  background: linear-gradient(145deg, #10233d, #071225);
-  border: 1px solid #17618a;
-  border-radius: 18px;
-  padding: 16px;
-  box-shadow: 0 0 35px #007db52b;
-}
-.stats {
-  display: flex;
-  justify-content: space-around;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-.stat {
-  background: #071426;
-  border: 1px solid #164a6c;
-  border-radius: 10px;
-  padding: 10px 16px;
-  min-width: 105px;
-}
-.stat small { display: block; color: #8db3ca; font-size: 10px; letter-spacing: 1px; }
-.stat strong { display: block; color: var(--cyan); font-size: 22px; margin-top: 4px; }
-#game {
-  width: 100%;
-  display: block;
-  border: 1px solid #1c7197;
-  border-radius: 12px;
-  background: #06101f;
-  touch-action: none;
-}
-#message {
-  min-height: 46px;
-  color: var(--green);
-  font-weight: bold;
-  padding: 14px 5px 4px;
-}
-.controls {
-  display: grid;
-  grid-template-columns: repeat(3, 58px);
-  gap: 8px;
-  justify-content: center;
-  margin: 14px auto;
-}
-.controls button, .action {
-  border: 1px solid #168eb7;
-  border-radius: 10px;
-  background: #0b2945;
-  color: white;
-  font-size: 20px;
-  padding: 12px;
-  cursor: pointer;
-  box-shadow: 0 0 12px #00bfff22;
-}
-.controls button:active, .action:active {
-  background: #075e82;
-  transform: scale(.96);
-}
-.controls .empty { visibility: hidden; }
-.actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
-.action { font-size: 13px; padding: 12px 20px; }
-.how {
-  text-align: left;
-  margin-top: 18px;
-  padding: 14px;
-  border-radius: 12px;
-  background: #071426;
-  color: #bdd5e6;
-  font-size: 13px;
-  line-height: 1.7;
-}
-.how strong { color: var(--cyan); }
-footer { color: #63859d; font-size: 11px; margin-top: 22px; }
+:root{--bg:#06111e;--panel:#0b1c2d;--panel2:#10263a;--line:#1b4964;--cyan:#35d9ff;--blue:#4d8dff;--mint:#5cf2c2;--text:#e8f6ff;--muted:#9ab5c8;--danger:#ff6685;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#123b58 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:42px 20px 30px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#071321dd,#0a2940dd)}
+.kicker{letter-spacing:.22em;color:var(--cyan);font-size:.72rem;font-weight:800}.chipmark{width:68px;height:68px;margin:0 auto 14px;border:2px solid var(--cyan);border-radius:14px;display:grid;place-items:center;box-shadow:0 0 28px #35d9ff55;position:relative;background:linear-gradient(145deg,#123b58,#071321)}
+.chipmark:before,.chipmark:after{content:"";position:absolute;inset:-9px 12px;border-top:2px solid var(--cyan);border-bottom:2px solid var(--cyan);opacity:.55}.chipmark:after{inset:12px -9px;border:0;border-left:2px solid var(--cyan);border-right:2px solid var(--cyan)}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.08;margin:8px 0;background:linear-gradient(90deg,#fff,#6ce6ff,#8caeff);color:transparent;background-clip:text}
+header p{color:var(--muted);margin:10px auto;max-width:720px}.tagline{color:#c2eaff;font-size:.9rem}
+main{max-width:1150px;margin:auto;padding:24px 16px 55px}.toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}.toolbar p{margin:0;color:var(--muted)}.search{background:#071321;border:1px solid var(--line);color:var(--text);padding:11px 13px;border-radius:10px;min-width:min(100%,260px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}.game-card{background:linear-gradient(145deg,#10263a,#091a2a);border:1px solid var(--line);border-radius:15px;padding:17px;min-height:195px;display:flex;flex-direction:column;box-shadow:0 12px 30px #0002;transition:.2s}.game-card:hover{transform:translateY(-3px);border-color:#35d9ff99}.game-icon{font-size:1.7rem}.game-card h2{font-size:1.05rem;margin:7px 0 4px}.game-card p{color:var(--muted);font-size:.87rem;margin:0 0 14px;flex:1}.meta{color:#7fdfff;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em}.btn,button{background:linear-gradient(90deg,#087da5,#2563c7);border:1px solid #5bdfff66;color:white;border-radius:9px;padding:10px 14px;font-weight:750;cursor:pointer}.btn:hover,button:hover{filter:brightness(1.15)}button.secondary{background:#132b40;border-color:var(--line)}button:disabled{opacity:.45;cursor:not-allowed}
+footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);padding:24px 12px;font-size:.83rem}
+.modal{position:fixed;inset:0;background:#020812dd;display:none;align-items:center;justify-content:center;padding:14px;z-index:5}.modal.open{display:flex}.dialog{width:min(760px,100%);max-height:92vh;overflow:auto;background:#0a1b2b;border:1px solid #267294;border-radius:16px;padding:20px;box-shadow:0 20px 80px #0009}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.dialog h2{margin:0}.close{font-size:1.2rem;padding:5px 11px}.playarea{margin-top:14px;background:#061321;border:1px solid var(--line);border-radius:12px;padding:17px;min-height:210px}.instructions{color:var(--muted);font-size:.9rem}.status{color:var(--mint);font-weight:700;margin:12px 0}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.row>*{margin:3px 0}.choice{background:#132d43;border:1px solid #28617c;border-radius:9px;padding:10px;cursor:pointer;color:var(--text)}.choice:hover{border-color:var(--cyan)}.choice.correct{background:#104332;border-color:var(--mint)}.choice.wrong{background:#4a1e32;border-color:var(--danger)}.big{font-size:1.35rem;font-weight:800;color:var(--cyan)}.track{height:16px;background:#173149;border-radius:20px;overflow:hidden;margin:12px 0}.track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#20c8e8,#68f0bb);transition:width .2s}.tiles{display:grid;grid-template-columns:repeat(4,minmax(42px,1fr));gap:7px;max-width:360px;margin:14px 0}.tile{padding:15px 5px;text-align:center;background:#102b42;border:1px solid #28617c;border-radius:8px;font-weight:800}.tile.on{background:#12617a;color:white}.wave{width:100%;height:120px;background:#071a2a;border:1px solid #24516b;border-radius:9px}.wave svg{width:100%;height:100%}.gate{display:inline-flex;min-width:78px;min-height:45px;align-items:center;justify-content:center;border:1px solid var(--cyan);border-radius:8px;background:#102c43;margin:5px;font-weight:800}.muted{color:var(--muted)}input[type=number],input[type=text],select{background:#071321;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px;max-width:100%}.chipboard{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;max-width:380px}.cell{aspect-ratio:1;border:1px solid #22536e;border-radius:6px;background:#102b42;display:grid;place-items:center;cursor:pointer;font-size:1.2rem}.cell.path{background:#0b5367}.cell.goal{border-color:var(--gold)}.cell.start{border-color:var(--mint)}
+@media(max-width:520px){header{padding-top:30px}.dialog{padding:14px}.playarea{padding:12px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="eyebrow">SEMICONDUCTOR ARCADE • VLSI CHALLENGE</div>
-  <h1>CHIP RUNNER <span style="color:#32e6ff">⚡</span></h1>
-  <div class="subtitle">Power the Processor — A mini game by Dalvi Aditi Nitin</div>
+ <div class="chipmark" aria-hidden="true"><span style="font-size:2rem">▦</span></div>
+ <div class="kicker">INTERACTIVE SEMICONDUCTOR ARCADE</div>
+ <h1>ADITI'S CHIP LAB</h1>
+ <p class="tagline">Dalvi Aditi Nitin · Electronics Engineering | VLSI Design &amp; Technology</p>
+ <p>Explore digital logic, chip fabrication, memory systems and signal verification through mini-games.</p>
 </header>
-
 <main>
-  <section class="panel">
-    <div class="stats">
-      <div class="stat"><small>ENERGY NODES</small><strong id="score">0 / 5</strong></div>
-      <div class="stat"><small>LEVEL</small><strong>01</strong></div>
-      <div class="stat"><small>STATUS</small><strong id="status">READY</strong></div>
-    </div>
-
-    <canvas id="game" width="600" height="400"
-      aria-label="Chip Runner game board"></canvas>
-
-    <div id="message" role="status">Collect 5 energy nodes and reach the processor core!</div>
-
-    <div class="controls" aria-label="Movement controls">
-      <button class="empty" tabindex="-1"> </button>
-      <button data-dir="up" aria-label="Move up">▲</button>
-      <button class="empty" tabindex="-1"> </button>
-      <button data-dir="left" aria-label="Move left">◀</button>
-      <button data-dir="down" aria-label="Move down">▼</button>
-      <button data-dir="right" aria-label="Move right">▶</button>
-    </div>
-
-    <div class="actions">
-      <button class="action" id="start">▶ START / RESTART</button>
-      <button class="action" id="help">HOW TO PLAY</button>
-    </div>
-
-    <div class="how" id="instructions">
-      <strong>MISSION:</strong> Collect all 5 glowing energy nodes, then reach the processor.
-      <br><strong>CONTROLS:</strong> Arrow keys or W, A, S, D. Use the buttons on mobile.
-      <br><strong>WARNING:</strong> Avoid red damaged circuit blocks. Hitting one ends the run.
-      <br><strong>TIP:</strong> Plan your route before moving!
-    </div>
-  </section>
+ <div class="toolbar"><p><strong id="count">11</strong> playable engineering challenges · Browser-based · No installation</p><input id="search" class="search" placeholder="Search games…" aria-label="Search games"></div>
+ <section class="grid" id="games"></section>
 </main>
-
-<footer>
-  DESIGNED FOR THE LOVE OF VLSI • DIGITAL LOGIC • SEMICONDUCTOR TECHNOLOGY
-  <br>Dalvi Aditi Nitin © 2026
-</footer>
-
+<footer>DESIGN · VERIFY · INNOVATE &nbsp;|&nbsp; Built for the semiconductor community<br>Created by Dalvi Aditi Nitin</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="gameTitle">
+ <div class="dialog"><div class="dialog-head"><div><div class="meta" id="gameMeta">CHALLENGE</div><h2 id="gameTitle">Game</h2></div><button class="secondary close" id="close" aria-label="Close game">✕</button></div><div class="playarea" id="playarea"></div></div>
+</div>
 <script>
-const canvas = document.getElementById("game");
-const ctx = canvas.getContext("2d");
-const scoreEl = document.getElementById("score");
-const statusEl = document.getElementById("status");
-const messageEl = document.getElementById("message");
-
-const cell = 40;
-const cols = 15;
-const rows = 10;
-
-const startPoint = { x: 1, y: 1 };
-const core = { x: 13, y: 8 };
-const obstacles = [
-  {x:4,y:1},{x:4,y:2},{x:4,y:3},
-  {x:7,y:3},{x:8,y:3},{x:9,y:3},
-  {x:10,y:5},{x:10,y:6},
-  {x:3,y:7},{x:4,y:7},{x:5,y:7},
-  {x:7,y:8},{x:7,y:9}
+const games=[
+ {id:'electron',icon:'⚡',name:'Electron Runner',level:'Arcade · Timing',desc:'Guide an electron through a silicon pathway. Dodge defects and collect energy.'},
+ {id:'logic',icon:'◈',name:'Logic Gate Master',level:'Digital logic',desc:'Choose the right gate to match a truth-table output.'},
+ {id:'wave',icon:'〰',name:'Waveform Detective',level:'Verification',desc:'Read a digital timing waveform and identify its signal behaviour.'},
+ {id:'fifo',icon:'▤',name:'FIFO Memory Master',level:'RTL concepts',desc:'Push and pop data while avoiding FIFO overflow and underflow.'},
+ {id:'flip',icon:'◫',name:'Flip-Flop Challenge',level:'Sequential logic',desc:'Predict the next state of D, T, JK and SR flip-flops.'},
+ {id:'defender',icon:'🛡',name:'Chip Defender',level:'Reaction',desc:'Stop incoming bugs from reaching the processor core.'},
+ {id:'factory',icon:'🏭',name:'Silicon Factory Simulator',level:'Fabrication',desc:'Arrange the major semiconductor fabrication steps in order.'},
+ {id:'binary',icon:'01',name:'Binary Code Hacker',level:'Number systems',desc:'Convert binary numbers to decimal before the timer runs out.'},
+ {id:'circuit',icon:'🔌',name:'Circuit Connection Puzzle',level:'Path puzzle',desc:'Connect the source to the chip by completing a circuit path.'},
+ {id:'maze',icon:'▦',name:'Microchip Maze',level:'Navigation',desc:'Find a route through the chip grid from input to output.'},
+ {id:'cpu',icon:'🧠',name:'Build Your Own CPU',level:'Architecture',desc:'Match CPU components to the jobs they perform.'}
 ];
-const nodePositions = [
-  {x:2,y:5},{x:6,y:1},{x:8,y:5},
-  {x:12,y:2},{x:12,y:7}
-];
-
-let player = {...startPoint};
-let collected = [];
-let running = false;
-let ended = false;
-let moveTimer = 0;
-
-function same(a,b) { return a.x===b.x && a.y===b.y; }
-function blocked(p) {
-  return obstacles.some(o=>same(o,p));
-}
-function draw() {
-  ctx.clearRect(0,0,canvas.width,canvas.height);
-
-  // circuit grid
-  ctx.strokeStyle = "rgba(35,135,180,.16)";
-  ctx.lineWidth = 1;
-  for(let x=0;x<=canvas.width;x+=cell) {
-    ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,canvas.height); ctx.stroke();
-  }
-  for(let y=0;y<=canvas.height;y+=cell) {
-    ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(canvas.width,y); ctx.stroke();
-  }
-
-  // circuit paths
-  ctx.strokeStyle = "rgba(0,190,255,.18)";
-  ctx.lineWidth = 3;
-  for(let y=0;y<rows;y+=2) {
-    ctx.beginPath();
-    ctx.moveTo(0,y*cell+20);
-    ctx.lineTo(canvas.width,y*cell+20);
-    ctx.stroke();
-  }
-
-  // damaged blocks
-  obstacles.forEach(o=>{
-    const x=o.x*cell+5, y=o.y*cell+5;
-    ctx.fillStyle="#4b1932";
-    ctx.fillRect(x,y,30,30);
-    ctx.strokeStyle="#ff557d";
-    ctx.lineWidth=2;
-    ctx.strokeRect(x,y,30,30);
-    ctx.strokeStyle="#ff557d";
-    ctx.beginPath();
-    ctx.moveTo(x+8,y+8); ctx.lineTo(x+22,y+22);
-    ctx.moveTo(x+22,y+8); ctx.lineTo(x+8,y+22);
-    ctx.stroke();
-  });
-
-  // processor core
-  const cx=core.x*cell+20, cy=core.y*cell+20;
-  ctx.shadowColor="#00dfff"; ctx.shadowBlur=18;
-  ctx.fillStyle="#075a82";
-  ctx.fillRect(cx-15,cy-15,30,30);
-  ctx.strokeStyle="#65edff"; ctx.lineWidth=2;
-  ctx.strokeRect(cx-15,cy-15,30,30);
-  ctx.shadowBlur=0;
-  ctx.fillStyle="#ffffff";
-  ctx.font="bold 10px Arial";
-  ctx.textAlign="center";
-  ctx.fillText("CPU",cx,cy+4);
-
-  // energy nodes
-  nodePositions.forEach((n,i)=>{
-    if(collected.includes(i)) return;
-    const x=n.x*cell+20, y=n.y*cell+20;
-    ctx.shadowColor="#68ffb0"; ctx.shadowBlur=16;
-    ctx.fillStyle="#68ffb0";
-    ctx.beginPath(); ctx.arc(x,y,8,0,Math.PI*2); ctx.fill();
-    ctx.shadowBlur=0;
-    ctx.strokeStyle="#d7fff0"; ctx.lineWidth=2;
-    ctx.beginPath(); ctx.arc(x,y,12,0,Math.PI*2); ctx.stroke();
-  });
-
-  // electron
-  const px=player.x*cell+20, py=player.y*cell+20;
-  ctx.shadowColor="#32e6ff"; ctx.shadowBlur=24;
-  const gradient=ctx.createRadialGradient(px-3,py-3,2,px,py,17);
-  gradient.addColorStop(0,"#ffffff");
-  gradient.addColorStop(.35,"#32e6ff");
-  gradient.addColorStop(1,"#087cff");
-  ctx.fillStyle=gradient;
-  ctx.beginPath(); ctx.arc(px,py,13,0,Math.PI*2); ctx.fill();
-  ctx.shadowBlur=0;
-  ctx.strokeStyle="#b8f8ff"; ctx.lineWidth=2;
-  ctx.beginPath(); ctx.arc(px,py,17,0,Math.PI*2); ctx.stroke();
-}
-
-function updateScore() {
-  scoreEl.textContent=collected.length+" / 5";
-}
-function reset() {
-  player={...startPoint};
-  collected=[];
-  running=true;
-  ended=false;
-  updateScore();
-  statusEl.textContent="ACTIVE";
-  messageEl.textContent="Mission started! Collect all five energy nodes.";
-  draw();
-}
-function finish(win) {
-  running=false;
-  ended=true;
-  statusEl.textContent=win?"WON":"FAILED";
-  messageEl.textContent=win
-    ?"🎉 PROCESSOR POWERED! Mission completed. Excellent work!"
-    :"⚠ CIRCUIT FAILURE! Press restart to try again.";
-  draw();
-}
-function move(dx,dy) {
-  if(!running || ended) return;
-  const next={x:player.x+dx,y:player.y+dy};
-  if(next.x<0||next.x>=cols||next.y<0||next.y>=rows) return;
-  if(blocked(next)) { finish(false); return; }
-
-  player=next;
-  nodePositions.forEach((n,i)=>{
-    if(same(player,n) && !collected.includes(i)) {
-      collected.push(i);
-      updateScore();
-      messageEl.textContent="⚡ Energy node collected! "+collected.length+" of 5.";
-    }
-  });
-
-  if(same(player,core)) {
-    if(collected.length===5) finish(true);
-    else messageEl.textContent="Processor locked! Collect all 5 energy nodes first.";
-  }
-  draw();
-}
-
-document.addEventListener("keydown",e=>{
-  const keys={
-    ArrowUp:[0,-1],w:[0,-1],W:[0,-1],
-    ArrowDown:[0,1],s:[0,1],S:[0,1],
-    ArrowLeft:[-1,0],a:[-1,0],A:[-1,0],
-    ArrowRight:[1,0],d:[1,0],D:[1,0]
-  };
-  if(keys[e.key]) {
-    e.preventDefault();
-    move(...keys[e.key]);
-  }
-});
-document.querySelectorAll("[data-dir]").forEach(btn=>{
-  btn.addEventListener("click",()=>{
-    const dirs={
-      up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]
-    };
-    move(...dirs[btn.dataset.dir]);
-  });
-});
-document.getElementById("start").addEventListener("click",reset);
-document.getElementById("help").addEventListener("click",()=>{
-  const box=document.getElementById("instructions");
-  box.hidden=!box.hidden;
-});
-reset();
+const $=s=>document.querySelector(s), area=$('#playarea');let cleanups=[];
+function render(){const q=$('#search').value.toLowerCase();const list=games.filter(g=>(g.name+' '+g.desc+' '+g.level).toLowerCase().includes(q));$('#count').textContent=list.length;$('#games').innerHTML=list.map(g=>`<article class="game-card"><div class="game-icon">${g.icon}</div><div class="meta">${g.level}</div><h2>${g.name}</h2><p>${g.desc}</p><button data-game="${g.id}">Play game →</button></article>`).join('');document.querySelectorAll('[data-game]').forEach(b=>b.onclick=()=>openGame(b.dataset.game))}
+$('#search').addEventListener('input',render);render();
+function say(t){return `<p class="status" aria-live="polite">${t}</p>`}
+function button(t,fn,cls=''){return `<button class="${cls}" data-action="${t.replace(/"/g,'')}">${t}</button>`}
+function openGame(id){const g=games.find(x=>x.id===id);$('#gameTitle').textContent=g.name;$('#gameMeta').textContent=g.level;$('#modal').classList.add('open');area.innerHTML='';({electron,logic,wave,fifo,flip,defender,factory,binary,circuit,maze,cpu})[id]()}
+function finish(content){area.innerHTML=content}
+function closeGame(){$('#modal').classList.remove('open');cleanups.forEach(f=>f());cleanups=[]}
+$('#close').onclick=closeGame;$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))closeGame()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeGame()});
+function electron(){let pos=1,score=0,active=true;finish(`<p class="instructions">Use the buttons to move the electron along the 12-node track. Avoid red defects; collect cyan energy cells.</p><div class="track"><span id="progress"></span></div><div class="big" id="runner">⚡ · · ☢ · ✦ · ☢ · ✦ · · ·</div><p id="runstatus" class="status">Position 1 / 12 · Energy 0</p><div class="row"><button id="left" class="secondary">← Left</button><button id="right">Move right →</button><button id="restart" class="secondary">Restart</button></div>`);const bad=new Set([4,8]),good=new Set([6,9]);function draw(){const icons=Array.from({length:12},(_,i)=>i===pos-1?'⚡':bad.has(i+1)?'☢':good.has(i+1)?'✦':'·');$('#runner').textContent=icons.join(' ');$('#progress').style.width=(pos/12*100)+'%';$('#runstatus').textContent=`Position ${pos}/12 · Energy ${score}`};function move(d){if(!active)return;pos=Math.max(1,Math.min(12,pos+d));if(bad.has(pos)){active=false;$('#runstatus').textContent='A defect blocked the path. Restart to try again.'}else{if(good.has(pos)){score++;good.delete(pos)}if(pos===12){active=false;$('#runstatus').textContent=`Chip reached! Energy collected: ${score}. You win!`} }draw()};$('#left').onclick=()=>move(-1);$('#right').onclick=()=>move(1);$('#restart').onclick=electron;draw()}
+function logic(){const qs=[['A=0, B=0','AND',0],['A=1, B=0','OR',1],['A=1, B=1','XOR',0],['A=0, B=1','NAND',1]];let i=0,score=0;function q(){if(i>=qs.length){finish(`<h3>Logic challenge complete!</h3>${say(`Score: ${score} / ${qs.length}`)}<button id="again">Play again</button>`);$('#again').onclick=logic;return}let [ab,answer,out]=qs[i];finish(`<p class="instructions">Select the gate whose output matches the target.</p><div class="big">${ab}</div><p>Target output: <strong>${out}</strong></p><div class="row">${['AND','OR','NOT','XOR','NAND','NOR'].map(x=>`<button class="choice" data-g="${x}">${x}</button>`).join('')}</div><p id="result" class="status">Question ${i+1} of ${qs.length} · Score ${score}</p>`);area.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const ok=b.dataset.g===answer;if(ok)score++;$('#result').textContent=ok?'Correct!':`Not quite. Correct gate: ${answer}`;area.querySelectorAll('[data-g]').forEach(x=>x.disabled=true);const n=document.createElement('button');n.textContent='Next →';n.onclick=()=>{i++;q()};area.append(n)})}q()}
+function wave(){const items=[['Clock','A regular repeating square wave','clock'],['Rising edge','A transition from logic 0 to logic 1','rise'],['Glitch','A short unwanted pulse','glitch']];let i=0,score=0;function draw(){if(i===3){finish(`<h3>Waveform analysis complete</h3>${say(`Score: ${score}/3`)}<button id="again">Try again</button>`);$('#again').onclick=wave;return}let [name,desc,type]=items[i];let path=type==='clock'?'M0 75 H20 V25 H50 V75 H80 V25 H110 V75 H140 V25 H170 V75 H200 V25 H230 V75 H260':type==='rise'?'M0 75 H110 V25 H260':'M0 75 H80 V25 H92 V75 H260';finish(`<p class="instructions">Identify the signal shown in the timing diagram.</p><div class="wave"><svg viewBox="0 0 260 100" preserveAspectRatio="none"><path d="M0 50 H260 M0 25 H260 M0 75 H260" stroke="#23465b" stroke-dasharray="3 5" fill="none"/><path d="${path}" stroke="#35d9ff" stroke-width="3" fill="none"/></svg></div><div class="row">${['Clock','Rising edge','Glitch','Falling edge'].map(x=>`<button class="choice" data-a="${x}">${x}</button>`).join('')}</div><p id="res" class="status">Signal ${i+1}/3</p>`);area.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{let ok=b.dataset.a===name;if(ok)score++;$('#res').textContent=ok?'Correct!':`Answer: ${name} — ${desc}`;area.querySelectorAll('[data-a]').forEach(x=>x.disabled=true);let n=document.createElement('button');n.textContent='Next →';n.onclick=()=>{i++;draw()};area.append(n)})}draw()}
+function fifo(){let q=[],next=1;function draw(msg='FIFO ready. Capacity: 4 entries.'){finish(`<p class="instructions">Write inserts a value at the rear. Read removes the oldest value from the front.</p><div class="big">FIFO BUFFER · 4 × 8-bit demo</div><div class="tiles">${[0,1,2,3].map(i=>`<div class="tile">${q[i]??'—'}</div>`).join('')}</div><p class="status">${msg}</p><p>Count: <strong>${q.length}</strong> / 4 &nbsp; Full: <strong>${q.length===4?'YES':'NO'}</strong> &nbsp; Empty: <strong>${q.length===0?'YES':'NO'}</strong></p><div class="row"><button id="write" ${q.length===4?'disabled':''}>Write data ${next}</button><button id="read" class="secondary" ${q.length===0?'disabled':''}>Read data</button><button id="clear" class="secondary">Reset</button></div>`);$('#write').onclick=()=>{q.push(next++);draw('Write successful. Data added at rear.')};$('#read').onclick=()=>{let v=q.shift();draw(`Read successful. Removed oldest value: ${v}.`)};$('#clear').onclick=()=>{q=[];next=1;draw()}}draw()}
+function flip(){let state=0;const types=['D','T','JK','SR'];let idx=0;function draw(){if(idx>=types.length){finish(`<h3>Flip-flop lab complete!</h3>${say('You explored four flip-flop types.')}<button id="again">Restart</button>`);$('#again').onclick=flip;return}let type=types[idx],a=type==='D'?1:type==='T'?1:type==='JK'?1:1,b=type==='JK'?1:0;let next=type==='D'?a:type==='T'?1-state:type==='JK'?1-state:(a===1&&b===0?1:state);finish(`<p class="instructions">Current Q = ${state}. Apply inputs and predict the next Q.</p><div class="big">${type} flip-flop</div><p>Inputs: ${type==='D'?'D = 1':type==='T'?'T = 1':type==='JK'?'J = 1, K = 1':'S = 1, R = 0'}</p><div class="row">${[0,1].map(v=>`<button class="choice" data-v="${v}">Next Q = ${v}</button>`).join('')}</div><p id="r" class="status">Stage ${idx+1}/4</p>`);area.querySelectorAll('[data-v]').forEach(x=>x.onclick=()=>{let ok=Number(x.dataset.v)===next;if(ok)state=next;$('#r').textContent=ok?'Correct next state!':`Correct answer: ${next}`;area.querySelectorAll('[data-v]').forEach(z=>z.disabled=true);let n=document.createElement('button');n.textContent='Next flip-flop';n.onclick=()=>{idx++;draw()};area.append(n)})}draw()}
+function defender(){let score=0,left=8,timer;finish(`<p class="instructions">Click each incoming bug before it reaches the chip. You have 8 bugs to stop.</p><div class="big" id="bug">🐛</div><p id="dstat" class="status">Bugs remaining: 8 · Score: 0</p><button id="zap">⚡ DEFEND</button>`);function next(){if(left<=0){$('#dstat').textContent=`Round complete. You stopped ${score} bugs!`;$('#zap').disabled=true;return}$('#bug').textContent=['🐛','🦠','👾'][Math.floor(Math.random()*3)];$('#dstat').textContent=`Bugs remaining: ${left} · Score: ${score}`;timer=setTimeout(()=>{left--;next()},1600)}$('#zap').onclick=()=>{if(left>0){score++;left--;clearTimeout(timer);next()}};next();cleanups.push(()=>clearTimeout(timer))}
+function factory(){const steps=['Design specification','Wafer preparation','Oxidation','Photolithography','Etching','Doping / ion implantation','Deposition and metallization','Packaging and testing'];let order=[...steps].sort(()=>Math.random()-.5);finish(`<p class="instructions">Tap each step in the correct fabrication order, from design to final test.</p><p class="muted">Choose the next stage:</p><div id="opts" class="row"></div><p id="fstat" class="status">Step 1 of 8</p>`);let i=0;function draw(){if(i===steps.length){$('#opts').innerHTML='';$('#fstat').textContent='Excellent! You completed the fabrication flow.';return}$('#opts').innerHTML=order.map(s=>`<button class="choice">${s}</button>`).join('');$('#opts').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.textContent===steps[i]){i++;$('#fstat').textContent=`Correct — step ${i} of 8`;draw()}else $('#fstat').textContent='Not quite. Try another stage.'})}draw()}
+function binary(){let n=Math.floor(Math.random()*24)+5,answer=n.toString(2);finish(`<p class="instructions">Convert this binary number to decimal.</p><div class="big" id="bin">${answer}</div><input id="guess" type="number" placeholder="Decimal answer"><button id="check">Check answer</button><p id="bstat" class="status">You can try again if needed.</p><button id="new" class="secondary">New number</button>`);$('#check').onclick=()=>$('#bstat').textContent=Number($('#guess').value)===n?'Correct! Binary '+answer+' = decimal '+n+'.':'Not yet. Hint: convert each bit using powers of 2.';$('#new').onclick=binary}
+function circuit(){let path=[0,1,5,9,10,11,15],selected=new Set([0]);finish(`<p class="instructions">Build a continuous path from the green input to the gold output. Tap cells in order. The intended route is shown by adjacent cells.</p><div class="chipboard" id="board"></div><p id="cstat" class="status">Start at the green input.</p><button id="reset" class="secondary">Reset path</button>`);function draw(){let board=$('#board');board.innerHTML=Array.from({length:16},(_,i)=>`<button class="cell ${i===0?'start':i===15?'goal':''} ${selected.has(i)?'path':''}" data-i="${i}">${i===0?'IN':i===15?'OUT':selected.has(i)?'━':'·'}</button>`).join('');board.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{let i=Number(b.dataset.i),last=[...selected].pop();if(path.includes(i)&&Math.abs(i-last)===1||path.includes(i)&&Math.abs(i-last)===4){selected.add(i);if(i===15)$('#cstat').textContent='Circuit complete! Chip powered successfully.';else $('#cstat').textContent='Good connection. Continue to output.';draw()}else $('#cstat').textContent='That connection is not adjacent to your current path.'})}draw();$('#reset').onclick=circuit}
+function maze(){const walls=new Set([1,3,6,9,10]);let pos=0;finish(`<p class="instructions">Move from INPUT to OUTPUT using the arrow buttons. Avoid blocked cells.</p><div class="chipboard" id="maze"></div><div class="row"><button data-m="up">↑</button><button data-m="left">←</button><button data-m="down">↓</button><button data-m="right">→</button></div><p id="mstat" class="status">Find the output at the bottom-right.</p><button id="mreset" class="secondary">Restart</button>`);function draw(){ $('#maze').innerHTML=Array.from({length:16},(_,i)=>`<div class="cell ${i===pos?'path':''}">${i===pos?'⚡':i===0?'IN':i===15?'OUT':walls.has(i)?'■':''}</div>`).join('')};function move(d){let r=Math.floor(pos/4),c=pos%4,nr=r+(d==='up'?-1:d==='down'?1:0),nc=c+(d==='left'?-1:d==='right'?1:0),n=nr*4+nc;if(nr<0||nr>3||nc<0||nc>3||walls.has(n)){$('#mstat').textContent='Blocked path. Try another direction.';return}pos=n;draw();$('#mstat').textContent=pos===15?'Output reached! Maze solved.':'Keep navigating to the output.'}area.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>move(b.dataset.m));$('#mreset').onclick=maze;draw()}
+function cpu(){const pairs=[['ALU','Performs arithmetic and logic operations'],['Control unit','Coordinates instruction execution'],['Registers','Hold small amounts of fast data'],['Memory','Stores program instructions and data']];let i=0,score=0;function draw(){if(i===pairs.length){finish(`<h3>CPU assembled!</h3>${say(`Correct matches: ${score}/4`)}<button id="again">Build again</button>`);$('#again').onclick=cpu;return}let [part,desc]=pairs[i];finish(`<p class="instructions">Select the component that matches this function.</p><div class="big">${desc}</div><div class="row">${['ALU','Control unit','Registers','Memory'].sort(()=>Math.random()-.5).map(x=>`<button class="choice" data-part="${x}">${x}</button>`).join('')}</div><p id="cpustat" class="status">Component ${i+1}/4</p>`);area.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>{let ok=b.dataset.part===part;if(ok)score++;$('#cpustat').textContent=ok?'Correct component!':`Correct answer: ${part}`;area.querySelectorAll('[data-part]').forEach(x=>x.disabled=true);let n=document.createElement('button');n.textContent='Next component';n.onclick=()=>{i++;draw()};area.append(n)})}draw()}
 </script>
 </body>
 </html>
